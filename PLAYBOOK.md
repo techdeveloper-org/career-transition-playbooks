@@ -10,7 +10,7 @@
 | **Production effort** | 70–100 founder-hours **[A]** |
 | **Status** | Watch. Strong fit, but needs 15–20 primary interviews per title |
 
-> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#2-evidence-legend-read-this-before-trusting-any-number).
+> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](README.md.
 
 ---
 
@@ -251,4 +251,4 @@ Build it once [title 07](07-global-role-specific-ai-playbooks.md) has proven the
 
 ---
 
-*Related: [Playbook README](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md) · [03 — AI for Indian Professions](03-ai-playbooks-indian-professions.md) · [07 — Global Role-Specific Playbooks](07-global-role-specific-ai-playbooks.md) · [06 — Interview Prep](06-spoken-english-interview-prep.md)*
+*Related: [Playbook README](README.md · [03 — AI for Indian Professions](03-ai-playbooks-indian-professions.md) · [07 — Global Role-Specific Playbooks](07-global-role-specific-ai-playbooks.md) · [06 — Interview Prep](06-spoken-english-interview-prep.md)*
