@@ -14,7 +14,7 @@ A concrete pivot roadmap for mid-career professionals — role remapping, proof 
 
 ## The problem
 
-A concrete pivot roadmap for mid-career professionals — role remapping, proof projects and a 90-day plan, not generic career advice.
+Career advice is generic because it is written without primary interviews. A useful pivot playbook requires knowing which transitions actually worked and which did not.
 
 The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
 
